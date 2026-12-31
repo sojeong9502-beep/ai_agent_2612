@@ -198,7 +198,7 @@
 | 이메일 요약 / 답장 초안 / 후속 업무 | `01_Daily_Briefing/Email_tasks/` |
 | 이미지, PPT, 카드뉴스, 디자인 결과물 | `02_Image/` |
 | 회의록, 보고서, 요약 및 업무 문서 | `03_Reports/` |
-| SNS 트렌드 / 시장조사 / 경쟁사 등 마케팅 자료 | `04_Trend/Insta_trend_market_research/` |
+| SNS 트렌드 / 시장조사 / 경쟁사 등 마케팅 자료 | `04_Trend/result/` (작성 중 자료 `data/`, 스크립트 `scripts/`, 스킬 `skills/`, 첨부 `image/`, 실행 파일 `tools/`) |
 | 총무, 회계, 영수증, 계약 및 정산 자료 | `05_Accounting/` |
 | 카카오톡 수집 자료 원본 | `06_Kakao/` |
 | 그 외 산출물 (행사, 백업 등) | 지정된 폴더 없음 (저장 전에 사용자에게 확인) |

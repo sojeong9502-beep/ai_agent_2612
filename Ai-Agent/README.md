@@ -118,7 +118,12 @@ Ai-Agent/
     ├── 02_Image/                         # 이미지, PPT, 카드뉴스, 디자인 결과물
     ├── 03_Reports/                       # 회의록, 보고서, 요약 및 업무 문서
     ├── 04_Trend/                         # 마케팅 트렌드 및 시장 분석
-    │   └── Insta_trend_market_research/  # SNS 트렌드, 시장조사 등 마케팅 자료
+    │   ├── scripts/                      # 업무용 json, js 파일
+    │   ├── skills/                       # 스킬 md 파일
+    │   ├── image/                        # 추가 자료 첨부
+    │   ├── data/                         # 노션 요약 전 작성 내용 (날짜별)
+    │   ├── tools/                        # 실행 파일
+    │   └── result/                       # pdf, txt 등 결과물
     ├── 05_Accounting/                    # 총무, 회계, 영수증, 계약 및 정산 자료
     └── 06_Kakao/                         # 카카오톡 수집 자료 원본
 ```
@@ -140,8 +145,8 @@ Ai-Agent/
 | 일일 업무 보고 | `workspace/01_Daily_Briefing/Today_schedule_briefing/YYYY-MM-DD_일일업무보고.md` |
 | 일정 브리핑 | `workspace/01_Daily_Briefing/Today_schedule_briefing/YYYY-MM-DD_일정브리핑.md` |
 | 이메일 요약 | `workspace/01_Daily_Briefing/Email_tasks/YYYY-MM-DD_이메일요약.md` |
-| SNS 트렌드 | `workspace/04_Trend/Insta_trend_market_research/YYYY-MM-DD_SNS트렌드.md` |
-| 콘텐츠 기획안 | `workspace/04_Trend/Insta_trend_market_research/YYYY-MM-DD_콘텐츠기획안.md` |
+| SNS 트렌드 | `workspace/04_Trend/result/YYYY-MM-DD_SNS트렌드.md` |
+| 콘텐츠 기획안 | `workspace/04_Trend/result/YYYY-MM-DD_콘텐츠기획안.md` |
 
 ## 7. 개인정보 보호
 
